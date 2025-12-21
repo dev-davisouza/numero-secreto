@@ -1,5 +1,9 @@
 let listaDeNumerosSorteados = [];
+<<<<<<< HEAD
 let numeroLimite = 50;
+=======
+let numeroLimite = 100;
+>>>>>>> 8000329d16a8c320e47d644fff07b3e33817c837
 let numeroSecreto = gerarNumeroAleatorio();
 let tentativas = 1;
 
